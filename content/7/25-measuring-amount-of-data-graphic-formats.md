@@ -295,6 +295,10 @@ style: |
 
 🔗 Відкрий <a href="https://qr.orioncentr.com.ua/CiFO7" target="_blank" rel="noopener noreferrer">вправу LearningApps</a> і перетягни картки так, щоб у парі були **однакові** значення.
 
+📱 Або скануй QR-код:
+
+![w:170](assets/25/learningapps-qr.svg)
+
 </div>
 <div>
 
